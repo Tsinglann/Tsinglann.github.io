@@ -14,7 +14,9 @@ from xml.etree import ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
 LEAVES = ('frontispiece', 'research', 'notes', 'bibliography', 'not-found')
-ASSETS = ('folio.css', 'folio.js', 'seal.svg', 'rei-bookplate.webp')
+ASSETS = ('folio.css', 'folio.js', 'clip-mark.webp', 'observatory.webp', 'library.webp',
+          'porcelain.webp', 'bookmark.webp',
+          'iris.webp', 'binding-seam.svg', 'endpaper.svg')
 ROUTES = {'/', '/research/', '/year-archive/', '/publications/', '/404.html'}
 ALIASES = {'/about/', '/about.html'}
 ORIGIN = 'https://tsinglann.github.io'

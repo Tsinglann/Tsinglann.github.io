@@ -6,13 +6,34 @@ description: 付文鑫的个人学术主页。以科学图版介绍颗粒物理�
 section: home
 redirect_from: [/about/, /about.html]
 ---
-<div class="folio-line"><span>F. W. <b>⁕</b> A Personal Atlas</span><span>Frontispiece · 01</span></div>
-<section class="titleleaf"><div class="leaf-heading">
-<figure class="bookplate"><span class="bookplate-mark" lang="la">Ex Libris</span><img src="/atlas-assets/rei-bookplate.webp" width="352" height="352" alt=""><figcaption><span lang="ja">綾波レイ</span><i lang="en">Rei Ayanami</i></figcaption></figure>
-<div><p class="kicker" lang="en">An illustrated introduction</p><h1 data-en="Research Atlas">研究图鉴</h1><p class="subtitle" lang="en">Granular Matter &amp; Language Models</p></div></div><div class="preface"><p data-en="How do collisions set a rotor in motion? How does a language model use the words before it? These two questions guide my research.">颗粒的碰撞怎样驱动一枚转子？语言模型又怎样利用前文预测下一个词？这是我关心的两类问题。</p><p class="byline" data-en="Fu Wenxin · Physics · Lanzhou University">付文鑫　撰辑 · 兰州大学物理学</p></div></section>
-<div class="section-rule"><h2 data-en="Contents">分卷目录</h2><span lang="en">Conspectus</span></div>
-<div class="catalogue">
-<article><div class="folio-line"><span>Vol. I</span><i>Tab. I</i></div><a class="picture" href="/research/#granular" aria-label="打开卷一：颗粒物理" data-en-label="Open volume I: Granular matter" tabindex="-1">{% include atlas/rotor.html %}</a><div class="catalogue-copy"><p class="kicker">Granular Matter</p><h3><a href="/research/#granular" data-en="Granular matter">颗粒物理</a></h3><p data-en="Read a granular bath through its probe: the angular position, fluctuations and response of a rotor.">用转子作探针，从角位置、涨落与响应读出颗粒浴中的随机运动。</p><a class="turn" href="/research/#granular" data-en="Open volume I →">翻阅卷一 →</a></div></article>
-<article><div class="folio-line"><span>Vol. II</span><i>Tab. II</i></div><a class="picture" href="/research/#language" aria-label="打开卷二：大语言模型" data-en-label="Open volume II: Large language models" tabindex="-1">{% include atlas/mask.html %}</a><div class="catalogue-copy"><p class="kicker">Large Language Models</p><h3><a href="/research/#language" data-en="Large language models">大语言模型</a></h3><p data-en="Study how a Transformer uses earlier tokens, and how to compare training choices under a fixed compute budget.">从词元之间的可见关系入手，研究上下文学习，也关注算力约束下的模型训练。</p><a class="turn" href="/research/#language" data-en="Open volume II →">翻阅卷二 →</a></div></article>
+<div class="sequence" data-lens="grain">
+  <section class="scene" aria-labelledby="cover-title">
+    <div class="exposures" aria-hidden="true">
+      <img class="exposure" data-cover="grain" src="/atlas-assets/observatory.webp" width="1672" height="941" fetchpriority="high" alt="">
+      <img class="exposure" data-cover="word" src="/atlas-assets/library.webp" width="1672" height="941" alt="">
+    </div>
+    <div class="scene-field wrap">
+      <div class="titles"><h1 id="cover-title"><span data-en="Research">研究</span><span data-en="Atlas">图鉴</span></h1></div>
+      <div class="scene-voice" data-voice="grain"><p data-en="How do collisions set a rotor in motion?">颗粒的碰撞，怎样驱动一枚转子？</p><a href="/research/#granular"><span data-en="Read volume I">读卷一</span> ↗</a></div>
+      <div class="scene-voice" data-voice="word" hidden><p data-en="How does a language model read what came before?">语言模型，怎样利用已经读过的词？</p><a href="/research/#language"><span data-en="Read volume II">读卷二</span> ↗</a></div>
+    </div>
+    <div class="control-bar"><div class="folio-controls wrap">
+      <nav id="volumes" class="reel" aria-label="选择分卷" data-en-label="Select a volume">
+        <a id="take-grain" href="#leaf-grain" data-take="grain"><i>01</i><span data-en="Granular matter">颗粒物理</span></a>
+        <a id="take-word" href="#leaf-word" data-take="word"><i>02</i><span data-en="Language models">大语言模型</span></a>
+      </nav>
+    </div></div>
+  </section>
+  <div class="leaves wrap">
+    <section id="leaf-grain" class="leaf" data-leaf="grain" aria-labelledby="take-grain">
+      <div class="leaf-text"><p class="kicker"><b>01</b> / Granular matter</p><h2 data-en="A rotor among grains">颗粒之间，一枚转子</h2><p data-en="Read a granular bath through its probe: the angular position, fluctuations and response of a rotor.">用转子作探针，从角位置、涨落与响应读出颗粒浴中的随机运动。</p><a class="turn" href="/research/#granular" data-en="Explore the rotor plate →">展开转子图版 →</a></div>
+      <figure class="proof"><div class="proof-label" aria-hidden="true"><i>Fig. I</i><span>PLAN VIEW</span></div>{% include atlas/rotor.html %}<figcaption data-en="The marked vane sets the angular position. Schematic, not data.">标记叶片定义角位置。原理示意，非实验数据。</figcaption></figure>
+    </section>
+    <section id="leaf-word" class="leaf" data-leaf="word" aria-labelledby="take-word">
+      <div class="leaf-text"><p class="kicker"><b>02</b> / Language models</p><h2 data-en="Reading a prefix">从已经读过的词开始</h2><p data-en="Which tokens are visible from this position? We study learning from context, and how to compare training choices at a fixed compute budget.">从词元之间的可见关系入手，研究上下文学习，也关注算力约束下的模型训练。</p><a class="turn" href="/research/#language" data-en="Explore the visibility plate →">展开可见性图版 →</a></div>
+      <figure class="proof"><div class="proof-label" aria-hidden="true"><i>Fig. II</i><span>READING ORDER</span></div>{% include atlas/mask.html %}<figcaption data-en="Hatching marks visible positions, not attention weights.">排线格是可见的位置，不代表注意力权重。</figcaption></figure>
+    </section>
+  </div>
 </div>
-<aside class="colophon"><div><p class="kicker">Colophon</p><h2 data-en="About the editor">关于撰辑者</h2></div><div><p data-en="My background is in theoretical physics at Lanzhou University. I use mathematical models, simulations and trajectory analysis to study nonequilibrium systems, and bring this quantitative perspective to language models.">我的专业背景是兰州大学理论物理。我用数学建模、数值模拟和轨迹分析研究非平衡系统，也把这种定量视角带入对语言模型的学习和研究。</p><a href="mailto:320220935111@lzu.edu.cn" data-en="Academic correspondence">学术联系</a><span class="sep">/</span><a href="https://github.com/Tsinglann" lang="en">GitHub</a></div></aside>
+<div class="endpaper-edge" aria-hidden="true"></div>
+<aside class="colophon wrap"><div><p class="kicker">Colophon</p><h2 data-en="About the editor">关于撰辑者</h2></div><div><p data-en="My background is in theoretical physics at Lanzhou University. I use mathematical models, simulations and trajectory analysis to study nonequilibrium systems, and bring this quantitative perspective to language models.">我的专业背景是兰州大学理论物理。我用数学建模、数值模拟和轨迹分析研究非平衡系统，也把这种定量视角带入对语言模型的学习和研究。</p><p class="correspondence"><a href="mailto:320220935111@lzu.edu.cn" data-en="Academic correspondence">学术联系</a><span class="sep"> / </span><a href="https://github.com/Tsinglann" lang="en">GitHub</a></p></div></aside>

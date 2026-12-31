@@ -41,6 +41,38 @@
     search.form.addEventListener('submit', e => e.preventDefault());
     search.form.addEventListener('reset', e => { e.preventDefault(); search.value = ''; filter(); search.focus(); });
   }
+  // The links remain an ordinary contents list on paper and without JS.
+  const sequence = q('.sequence');
+  if (sequence) {
+    const tabs = all('[data-take]'), panels = all('[data-leaf]');
+    q('.reel').setAttribute('role', 'tablist');
+    function select(key, userTurn = false) {
+      if (userTurn && sequence.dataset.lens !== key) sequence.dataset.turned = '';
+      sequence.dataset.lens = key;
+      for (const tab of tabs) {
+        const on = tab.dataset.take === key;
+        tab.setAttribute('aria-selected', String(on)); tab.tabIndex = on ? 0 : -1;
+      }
+      for (const panel of panels) panel.hidden = panel.dataset.leaf !== key;
+      for (const voice of all('[data-voice]')) voice.hidden = voice.dataset.voice !== key;
+    }
+    tabs.forEach((tab, i) => {
+      tab.setAttribute('role', 'tab'); tab.setAttribute('aria-controls', tab.hash.slice(1));
+      tab.addEventListener('click', e => {
+        if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+        e.preventDefault(); select(tab.dataset.take, true);
+      });
+      tab.addEventListener('keydown', e => {
+        if (e.key === ' ') { e.preventDefault(); select(tab.dataset.take, true); return; }
+        const target = {ArrowRight:(i+1)%tabs.length, ArrowLeft:(i+tabs.length-1)%tabs.length, Home:0, End:tabs.length-1}[e.key];
+        if (target === undefined) return;
+        e.preventDefault(); select(tabs[target].dataset.take, true); tabs[target].focus();
+      });
+    });
+    panels.forEach(panel => { panel.setAttribute('role', 'tabpanel'); panel.tabIndex = 0; });
+    const fromHash = () => { const tab = tabs.find(t => t.hash === location.hash || '#' + t.id === location.hash); if (tab) select(tab.dataset.take); };
+    select('grain'); fromHash(); window.addEventListener('hashchange', fromHash);
+  }
   function bindRange(id, draw) { const input = q(id); if (input) { const update = () => draw(Number(input.value)); input.addEventListener('input', update); update(); } }
   bindRange('#theta', a => {
     q('#vane-set').setAttribute('transform', `rotate(${-a})`);

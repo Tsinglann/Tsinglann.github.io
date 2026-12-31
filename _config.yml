@@ -20,8 +20,14 @@ include:
   - not-found.html
   - folio.css
   - folio.js
-  - seal.svg
-  - rei-bookplate.webp
+  - clip-mark.webp
+  - observatory.webp
+  - library.webp
+  - porcelain.webp
+  - bookmark.webp
+  - iris.webp
+  - binding-seam.svg
+  - endpaper.svg
 collections_dir: _edition_collections
 future: false
 unpublished: false
