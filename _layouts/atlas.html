@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ page.title }} · 付文鑫</title><meta name="description" content="{{ page.description }}">
+<meta name="color-scheme" content="light dark"><link rel="icon" type="image/svg+xml" href="/atlas-assets/seal.svg">
+<script>try{const t=localStorage.getItem('folio-paper');if(t==='dark'||t==='light')document.documentElement.dataset.paper=t}catch(e){}</script>
+<link rel="stylesheet" href="/atlas-assets/folio.css"><script defer src="/atlas-assets/folio.js"></script>
+</head>
+<body data-section="{{ page.section }}">
+<a class="skip" href="#main" data-en="Skip to content">跳到正文</a>
+<header class="mast"><div class="mast-inner wrap">
+<a class="signature" href="/"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="/atlas-assets/seal.svg#seal"/></svg><span>付文鑫 <i lang="en">Fu Wenxin</i></span></a>
+<nav aria-label="主目录" data-en-label="Contents"><a data-nav="home" href="/" data-en="Frontispiece">扉页</a><a data-nav="research" href="/research/" data-en="Research">研究图版</a><a data-nav="notes" href="/year-archive/" data-en="Reader’s notes">阅读札记</a><a data-nav="books" href="/publications/" data-en="Bibliography">文献索引</a></nav>
+<div class="tools" data-enhance hidden><button type="button" id="reader-language" aria-label="Switch to English">EN</button><button type="button" id="paper" data-en="Night paper" aria-pressed="false">夜读</button></div>
+</div></header>
+<main id="main" class="wrap" tabindex="-1">{{ content }}</main>
+<footer class="foot wrap"><span>付文鑫 <i>·</i> <span lang="en">Fu Wenxin</span></span><span class="running" lang="en">A Research Atlas</span><a href="#main" data-en="Back to top ↑">回到页首 ↑</a></footer>
+</body></html>

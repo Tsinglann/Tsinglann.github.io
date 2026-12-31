@@ -1,4 +1,9 @@
-# Academic Pages
+# 付文鑫 · 研究图鉴
+
+现行版分为颗粒物理与大语言模型两卷。运行 `python3 -I scripts/atlas.py preview` 后可在本机审阅；页面来源、公开边界和发布检查见 [ARCHITECTURE.md](ARCHITECTURE.md)。**不要按下方旧模板说明添加个人研究文件或附件。**
+
+## 原 academicpages 模板说明（仅作归档）
+
 **Academic Pages is a GitHub Pages template for personal and professional portfolio-oriented websites.**
 
 ![Academic Pages template example](images/themes/homepage-light.png "Academic Pages template example")

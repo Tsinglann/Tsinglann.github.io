@@ -1,0 +1,20 @@
+<svg class="engraving rotor" viewBox="0 0 440 230" role="img" aria-labelledby="rotor-title rotor-desc" xmlns="http://www.w3.org/2000/svg">
+<title id="rotor-title" data-en="Four-vane rotor, plan view">四叶转子俯视图</title><desc id="rotor-desc" data-en="A marked vane defines the angular position about a fixed axis. Angles increase anticlockwise from the right-hand baseline.">以固定转轴为原点，标记叶片相对右向基准线的逆时针转角定义角位置。</desc>
+<defs>
+ <pattern id="hatch-r" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M-1 1l2-2M0 5l5-5m-1 6 2-2" class="hair"/></pattern>
+ <g id="vane"><path d="M10 -2 L32 -2 L36 -7 L64 -7 L66 -5 L66 7 L34 7 L31 2 L10 2Z" class="metal"/><path d="M35 -6h29V5H35z" fill="url(#hatch-r)"/><path d="M35 4h29M36 7h28" class="hair"/></g>
+ <g id="grain"><circle r="3.6" class="metal"/><path d="M-2 1q1 2 3 1M-2 0l1-2" class="hair"/></g>
+ <path id="tick-r" d="M0 -83v5" class="brass-line"/>
+</defs>
+<g class="guides"><path d="M24 188h14m-7-7v14M401 42h14m-7-7v14"/><path d="M188 23v181M83 116h212" stroke-dasharray="5 4 1 4"/></g>
+<g transform="translate(188 116)">
+ <circle r="88" class="rule-ring"/><circle r="84" class="rule-ring"/><circle r="74" class="guides" stroke-dasharray="1 5"/>
+ <g><use href="#tick-r"/><use href="#tick-r" transform="rotate(15)"/><use href="#tick-r" transform="rotate(30)"/><use href="#tick-r" transform="rotate(45)"/><use href="#tick-r" transform="rotate(60)"/><use href="#tick-r" transform="rotate(75)"/><use href="#tick-r" transform="rotate(90)"/></g>
+ <g class="grain-field"><use href="#grain" x="-51" y="-35"/><use href="#grain" x="-26" y="-55"/><use href="#grain" x="18" y="-59"/><use href="#grain" x="43" y="-48"/><use href="#grain" x="62" y="19"/><use href="#grain" x="38" y="37"/><use href="#grain" x="-41" y="39"/><use href="#grain" x="-54" y="9"/><use href="#grain" x="-5" y="58"/><use href="#grain" x="10" y="38"/></g>
+ <path d="M0 0h103" class="datum"/><g id="vane-set" transform="rotate(-30)"><use href="#vane"/><use href="#vane" transform="rotate(90)"/><use href="#vane" transform="rotate(180)"/><use href="#vane" transform="rotate(270)"/><path d="M41 -4h19" class="accent-line" stroke-width="2.6"/><circle cx="63" r="2.2" class="index-dot"/></g>
+ <circle r="10" class="metal"/><circle r="7" class="rule-ring"/><circle r="3" class="index-dot"/>
+ <path id="angle-arc" d="M72 0A72 72 0 0 0 62.35 -36" class="accent-line" stroke-width="2"/>
+</g>
+<g class="leader"><path d="M193 111l72-69h46"/><path d="M137 81l-30-24H68"/><path d="M268 116h42"/></g>
+<g class="label"><text x="319" y="45">O</text><text x="43" y="60">g</text><text x="319" y="121">0°</text><text x="282" y="83" class="accent-text">θ</text><text x="180" y="21" class="small-label">90°</text></g>
+</svg>
