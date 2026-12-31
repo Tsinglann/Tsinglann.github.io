@@ -12,7 +12,7 @@
 | `/publications/` | `_atlas/bibliography.html` | 依原作者署名的已发表文献选读，不是个人发表目录 |
 | `/404.html` | `_atlas/not-found.html` | 当前版本未收录的地址 |
 
-共同书页是 `_layouts/atlas.html`；图版在 `_includes/atlas/`，两页复用同一份 SVG。`atlas-assets/` 只有排版 CSS、交互 JS 与矢量徽记。中文是 HTML 正文，英文是相应元素的 `data-en`；本地搜索不发送查询，也没有全文抓取或数据同步任务。
+共同书页是 `_layouts/atlas.html`；图版在 `_includes/atlas/`，两页复用同一份 SVG。`atlas-assets/` 只有排版 CSS、交互 JS、矢量徽记与扉页藏书票。藏书票 `rei-bookplate.webp` 由旧站公开头像 `images/profile.png` 缩制，保留雾蓝发色与胭脂红细节，不作研究配图，也不加载整套旧图库。中文是 HTML 正文，英文是相应元素的 `data-en`；本地搜索不发送查询，也没有全文抓取或数据同步任务。
 
 ## 本机审阅（不需要安装 Ruby 包）
 
@@ -31,7 +31,7 @@ JEKYLL_ENV=production bundle exec jekyll build --destination _site
 python3 -I scripts/atlas.py audit _site
 ```
 
-`_config.yml` 默认排除文件，仅开放当前版页面、布局和三项静态资源；旧页面、旧图、附件、文章、示例 collection 不属于新版。检查器要求实际产物与公开路径清单匹配，并检查站内链接、图版锚点、站点地图和订阅条目。任何意外的输出都应阻止上线。预览器复用相同的布局、图版和页面，但不运行 Jekyll 插件，不能代替发布前对正式 `_site` 的审查。
+`_config.yml` 默认排除文件，仅开放当前版页面、布局和四项静态资源；旧页面、旧图、附件、文章、示例 collection 不属于新版。检查器要求实际产物与公开路径清单匹配，并检查站内链接、图版锚点、站点地图和订阅条目。任何意外的输出都应阻止上线。预览器复用相同的布局、图版和页面，但不运行 Jekyll 插件，不能代替发布前对正式 `_site` 的审查。
 
 ## 编辑界线
 

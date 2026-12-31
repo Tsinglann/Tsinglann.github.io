@@ -21,6 +21,7 @@ include:
   - folio.css
   - folio.js
   - seal.svg
+  - rei-bookplate.webp
 collections_dir: _edition_collections
 future: false
 unpublished: false
